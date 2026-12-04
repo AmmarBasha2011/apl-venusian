@@ -1,0 +1,20 @@
+{
+  "name": "venusian",
+  "package": "venusian",
+  "version": "1.0.0",
+  "title": "مكتبة venusian — مكتبة venusian للغة APL للغة APL",
+  "description": "مكتبة venusian للغة APL. كلمات عربية للغة APL تلف حزمة venusian.",
+  "entry": "venusian_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "venusian"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "venusian"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-venusian"
+}
