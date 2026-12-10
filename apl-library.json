@@ -3,7 +3,7 @@
  "package": "venusian",
  "version": "1.0.0",
  "title": "مكتبة venusian للغة APL",
- "description": "مكتبة venusian للغة APL. كلمات عربية للغة APL تلف حزمة venusian.",
+ "description": "تأجيل تنفيذ المزيّنات إلى وقت المسح بأسماء عربية: الماسحات والإرفاق.",
  "entry": "venusian_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
